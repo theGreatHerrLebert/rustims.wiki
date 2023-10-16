@@ -1,1 +1,11 @@
-# Mscore
+# Introduction
+
+# Installation
+
+# Datastructures
+
+## Spectra
+
+## Frames
+
+## Slices
