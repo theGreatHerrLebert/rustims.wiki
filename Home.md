@@ -2,8 +2,7 @@ Welcome to the rustims wiki!
 
 We want to bring together the Rust programming language and ion-mobility mass spectrometry. But that's not all! Rustims
 aims to be a general low-level framework for efficient data representation and processing but also comes with bindings
-for either Python or Julia. We also provide a common interface that can be used from people 
-with different backgrounds or language preferences. Rustims is designed to be fast, memory efficient and easy to use.
+for either Python or Julia. Rustims is designed to be fast, memory efficient and easy to use.
 While the implemented data structures and algorithms are not necessarily limited to a single MS platform, so far we are 
 focussing on timsTOF data from Bruker Daltonics.
 
