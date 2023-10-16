@@ -17,10 +17,10 @@ It is structured into the following sub-projects:
   Contains rust code to read from bruker TDF files.
 
 - [pyims_connector](https://github.com/theGreatHerrLebert/rustims/wiki/Pyims_connector)
-  Contains python bindings for the mscore and rustdf functionality.
+  Contains python bindings for mscore and rustdf functionality.
 
 - [imsjl_connector](https://github.com/theGreatHerrLebert/rustims/wiki/Imsjl_connector)
-  Contains julia bindings for the mscore and rustdf functionality.
+  Contains julia bindings for mscore and rustdf functionality.
 
 - [pyims](https://github.com/theGreatHerrLebert/rustims/wiki/Pyims)
   Contains python code that uses the pyims_connector to provide a high-level interface.
