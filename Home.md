@@ -10,19 +10,19 @@ Rustims is still in an early development stage, and we are happy about any feedb
 
 It is structured into the following sub-projects:
 
-- [mscore](https://github.com/theGreatHerrLebert/rustims/wiki/Mscore)
+- [mscore](https://github.com/theGreatHerrLebert/rustims/wiki/mscore)
   Contains the core data structures for efficient data representation and processing.
 
-- [rustdf](https://github.com/theGreatHerrLebert/rustims/wiki/Rustdf)
+- [rustdf](https://github.com/theGreatHerrLebert/rustims/wiki/rustdf)
   Contains rust code to read from bruker TDF files.
 
-- [imspy_connector](https://github.com/theGreatHerrLebert/rustims/wiki/Pyims_connector)
+- [imspy_connector](https://github.com/theGreatHerrLebert/rustims/wiki/imspy_connector)
   Contains python bindings for mscore and rustdf functionality.
 
-- [imsjl_connector](https://github.com/theGreatHerrLebert/rustims/wiki/Imsjl_connector)
+- [imsjl_connector](https://github.com/theGreatHerrLebert/rustims/wiki/imsjl_connector)
   Contains julia bindings for mscore and rustdf functionality.
 
-- [imspy](https://github.com/theGreatHerrLebert/rustims/wiki/Pyims)
+- [imspy](https://github.com/theGreatHerrLebert/rustims/wiki/imspy)
   Contains python code that uses the pyims_connector to provide a high-level interface.
 
 - [IMSJL](https://github.com/theGreatHerrLebert/rustims/wiki/IMSJL)
